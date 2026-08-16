@@ -1,0 +1,2361 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title id="pageTitle">ياسر محمد البلوي — مطوّر واجهات ويب وأخصائي تقنية</title>
+  <meta name="description" content="الموقع التعريفي والسيرة الذاتية لماجد فهد البلوي — فني دعم تقني، صيانة حاسب آلي، ومساعد إداري وإدارة أنظمة مكتبية">
+  <meta property="og:title" content="الموقع التعريفي والسيرة الذاتية لماجد فهد البلوي — فني دعم تقني، صيانة حاسب آلي، ومساعد إداري وإدارة أنظمة مكتبية">
+  <meta property="og:description" content="مطوّر واجهات ويب وأخصائي دعم فني — خبرة +4 سنوات في التقنية والمنصات الرقمية">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://cv-yasser-albalawi.vercel.app/">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='8' fill='%230f172a'/><path d='M11 11L6 16l5 5M21 11l5 5-5 5M18 9l-4 14' stroke='%233b82f6' stroke-width='2.5' stroke-linecap='round' stroke-linejoin='round'/></svg>">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@300;400;500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --c1: #090d16;
+      --c2: #0f172a;
+      --c3: #1e293b;
+      --accent: #3b82f6;
+      --accent-dim: #2563eb;
+      --accent-glow: rgba(59, 130, 246, 0.15);
+      --accent-glow-strong: rgba(59, 130, 246, 0.35);
+      --white: #ffffff;
+      --t1: #f8fafc;
+      --t2: #cbd5e1;
+      --t3: #94a3b8;
+      --t4: #64748b;
+      --t5: #0f172a;
+      --t6: #334155;
+      --border: #e2e8f0;
+      --bg: #f8fafc;
+      --card: #ffffff;
+      --ease: cubic-bezier(0.16, 1, 0.3, 1);
+    }
+
+    *, *::before, *::after {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      -webkit-tap-highlight-color: transparent;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      -webkit-text-size-adjust: 100%;
+    }
+
+    body {
+      font-family: 'IBM Plex Sans Arabic', 'Plus Jakarta Sans', sans-serif;
+      color: var(--t5);
+      background: var(--bg);
+      direction: rtl;
+      line-height: 1.65;
+      -webkit-font-smoothing: antialiased;
+      overflow-x: hidden;
+      transition: background 0.3s ease, opacity 0.16s ease, filter 0.16s ease;
+    }
+
+    body.lang-fading {
+      opacity: 0.85;
+      filter: blur(0.8px);
+    }
+
+    /* ── MOBILE TOUCH & ACTIVE FEEDBACK ── */
+    button:active, .b:active, .ct-c:active, .n-cta:active, .n-lang:active, .s-top:active, .tl-link:active {
+      transform: scale(0.96) !important;
+      transition: transform 0.08s ease !important;
+    }
+
+    html[dir="ltr"] body {
+      font-family: 'Plus Jakarta Sans', 'IBM Plex Sans Arabic', sans-serif;
+      direction: ltr;
+      text-align: left;
+    }
+
+    /* ── FLOATING GLASS CAPSULE NAVIGATION ── */
+    .n-container {
+      position: fixed;
+      top: 16px;
+      right: 0;
+      left: 0;
+      z-index: 99;
+      display: flex;
+      justify-content: center;
+      padding: 0 16px;
+      pointer-events: none;
+    }
+
+    .n-island {
+      pointer-events: auto;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      position: relative;
+      max-width: 880px;
+      width: 100%;
+      height: 56px;
+      padding: 0 10px;
+      background: rgba(9, 13, 22, 0.82);
+      backdrop-filter: blur(24px);
+      -webkit-backdrop-filter: blur(24px);
+      border: 1px solid rgba(255, 255, 255, 0.12);
+      border-radius: 100px;
+      box-shadow: 0 12px 32px -8px rgba(0, 0, 0, 0.5), inset 0 1px 0 rgba(255, 255, 255, 0.12);
+      transition: all 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+    }
+
+    .n-island.s {
+      background: rgba(9, 13, 22, 0.95);
+      border-color: rgba(59, 130, 246, 0.35);
+      box-shadow: 0 16px 40px -6px rgba(0, 0, 0, 0.65), 0 0 0 1px rgba(59, 130, 246, 0.15);
+    }
+
+    .n-side {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      z-index: 2;
+    }
+
+    .n-side-start {
+      display: flex;
+      align-items: center;
+      padding: 0 6px;
+    }
+
+    .n-side-end {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      justify-content: flex-end;
+    }
+
+    .n-l {
+      font-size: 16px;
+      font-weight: 800;
+      color: #ffffff;
+      text-decoration: none;
+      letter-spacing: -0.02em;
+      display: inline-flex;
+      align-items: center;
+      gap: 2px;
+      padding: 0 6px;
+    }
+
+    .n-l span {
+      color: var(--accent);
+    }
+
+    /* DEAD-CENTER LINKS */
+    .n-r {
+      position: absolute;
+      left: 50%;
+      top: 50%;
+      transform: translate(-50%, -50%);
+      display: flex;
+      align-items: center;
+      gap: 2px;
+      list-style: none;
+      background: rgba(255, 255, 255, 0.04);
+      border: 1px solid rgba(255, 255, 255, 0.07);
+      padding: 3px;
+      border-radius: 100px;
+      z-index: 1;
+    }
+
+    .n-r a {
+      color: rgba(255, 255, 255, 0.72);
+      text-decoration: none;
+      font-size: 13px;
+      font-weight: 700;
+      padding: 6px 14px;
+      border-radius: 100px;
+      transition: color 0.2s var(--ease), background 0.2s var(--ease), transform 0.2s var(--ease);
+      display: inline-block;
+      white-space: nowrap;
+    }
+
+    .n-r a:hover {
+      color: #ffffff;
+      background: rgba(255, 255, 255, 0.12);
+      transform: translateY(-1px);
+    }
+
+    /* Language Switcher Button */
+    .n-lang {
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      background: rgba(255, 255, 255, 0.06);
+      border: 1px solid rgba(255, 255, 255, 0.14);
+      color: #ffffff;
+      padding: 6px 12px;
+      border-radius: 100px;
+      font-family: inherit;
+      font-size: 11.5px;
+      font-weight: 700;
+      cursor: pointer;
+      transition: all 0.2s var(--ease);
+      user-select: none;
+    }
+
+    .n-lang:hover {
+      background: rgba(255, 255, 255, 0.14);
+      border-color: rgba(255, 255, 255, 0.28);
+      transform: translateY(-1px);
+    }
+
+    .n-lang svg {
+      width: 12px;
+      height: 12px;
+      opacity: 0.9;
+    }
+
+    .n-cta {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      background: linear-gradient(135deg, #3b82f6 0%, #1d4ed8 100%);
+      color: #ffffff !important;
+      padding: 7px 18px;
+      border-radius: 100px;
+      font-size: 12.5px;
+      font-weight: 800;
+      text-decoration: none;
+      box-shadow: 0 4px 14px rgba(59, 130, 246, 0.35), inset 0 1px 0 rgba(255, 255, 255, 0.25);
+      transition: all 0.25s var(--ease);
+      white-space: nowrap;
+    }
+
+    .n-cta:hover {
+      transform: translateY(-1px);
+      box-shadow: 0 6px 20px rgba(59, 130, 246, 0.55);
+      filter: brightness(1.1);
+    }
+
+    .n-m {
+      display: none;
+      background: rgba(255, 255, 255, 0.08);
+      border: 1px solid rgba(255, 255, 255, 0.14);
+      color: #fff;
+      cursor: pointer;
+      padding: 8px;
+      border-radius: 50%;
+    }
+
+    /* ── HERO SECTION ── */
+    .hero {
+      min-height: 100vh;
+      background: var(--c1);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      padding: 100px 24px 80px;
+      position: relative;
+      overflow: hidden;
+    }
+
+    /* Grid blueprint pattern */
+    .hero::before {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background-image:
+        linear-gradient(rgba(59, 130, 246, 0.09) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(59, 130, 246, 0.09) 1px, transparent 1px);
+      background-size: 44px 44px;
+      pointer-events: none;
+      mask-image: radial-gradient(circle at 50% 45%, black 45%, transparent 85%);
+      -webkit-mask-image: radial-gradient(circle at 50% 45%, black 45%, transparent 85%);
+    }
+
+    /* Glow Ambient */
+    .hero::after {
+      content: '';
+      position: absolute;
+      width: 520px;
+      height: 520px;
+      border-radius: 50%;
+      background: radial-gradient(circle, rgba(59, 130, 246, 0.12) 0%, transparent 70%);
+      top: 50%;
+      left: 50%;
+      transform: translate(-50%, -50%);
+      pointer-events: none;
+    }
+
+    .h-wrap {
+      max-width: 800px;
+      width: 100%;
+      margin: 0 auto;
+      position: relative;
+      z-index: 2;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      text-align: center;
+    }
+
+    .h-badge-box {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      font-size: 13px;
+      font-weight: 700;
+      color: #93c5fd;
+      background: rgba(15, 23, 42, 0.75);
+      border: 1px solid rgba(59, 130, 246, 0.25);
+      padding: 7px 18px;
+      border-radius: 8px;
+      margin-bottom: 24px;
+      letter-spacing: 0.02em;
+      backdrop-filter: blur(12px);
+      box-shadow: 0 4px 16px rgba(0, 0, 0, 0.25), inset 0 1px 0 rgba(255, 255, 255, 0.08);
+      opacity: 0;
+      animation: hFade 0.6s var(--ease) 0.1s forwards;
+      transition: border-color 0.25s ease, transform 0.25s ease;
+    }
+
+    .h-badge-box:hover {
+      border-color: rgba(59, 130, 246, 0.5);
+      transform: translateY(-2px);
+    }
+
+    .h-badge-code {
+      font-family: monospace;
+      font-size: 12px;
+      color: #38bdf8;
+      background: rgba(56, 189, 248, 0.12);
+      padding: 2px 7px;
+      border-radius: 4px;
+      border: 1px solid rgba(56, 189, 248, 0.25);
+      font-weight: 800;
+    }
+
+    .h-tech-strip {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      flex-wrap: wrap;
+      margin-top: 36px;
+      max-width: 680px;
+      opacity: 0;
+      animation: hFade 0.7s var(--ease) 0.65s forwards;
+    }
+
+    .tech-pill {
+      font-size: 11.5px;
+      font-weight: 600;
+      color: rgba(255, 255, 255, 0.65);
+      background: rgba(255, 255, 255, 0.04);
+      border: 1px solid rgba(255, 255, 255, 0.1);
+      padding: 4px 12px;
+      border-radius: 6px;
+      transition: all 0.2s ease;
+      user-select: none;
+    }
+
+    .tech-pill:hover {
+      color: #ffffff;
+      background: rgba(255, 255, 255, 0.09);
+      border-color: rgba(59, 130, 246, 0.4);
+      transform: translateY(-1px);
+    }
+
+    .h-name {
+      font-size: clamp(34px, 6.2vw, 56px);
+      font-weight: 800;
+      color: #ffffff;
+      line-height: 1.15;
+      letter-spacing: -0.03em;
+      margin-bottom: 18px;
+      text-align: center;
+      opacity: 0;
+      animation: hFade 0.7s var(--ease) 0.25s forwards;
+    }
+
+    .h-sub {
+      font-size: clamp(15.5px, 2.2vw, 19px);
+      color: var(--t2);
+      line-height: 1.75;
+      max-width: 640px;
+      margin: 0 auto 36px;
+      text-align: center;
+      opacity: 0;
+      animation: hFade 0.7s var(--ease) 0.4s forwards;
+    }
+
+    .h-sub strong {
+      color: #60a5fa;
+      font-weight: 700;
+    }
+
+    .h-btns {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 14px;
+      flex-wrap: wrap;
+      opacity: 0;
+      animation: hFade 0.7s var(--ease) 0.55s forwards;
+    }
+
+    .b {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 12px 24px;
+      border-radius: 100px;
+      font-family: inherit;
+      font-size: 14px;
+      font-weight: 700;
+      text-decoration: none;
+      cursor: pointer;
+      border: none;
+      transition: all 0.25s var(--ease);
+    }
+
+    .b svg {
+      width: 16px;
+      height: 16px;
+    }
+
+    .b1 {
+      background: linear-gradient(135deg, #3b82f6 0%, #2563eb 100%);
+      color: #ffffff;
+      box-shadow: 0 4px 16px rgba(59, 130, 246, 0.4);
+    }
+
+    .b1:hover {
+      background: linear-gradient(135deg, #60a5fa 0%, #2563eb 100%);
+      transform: translateY(-2px);
+      box-shadow: 0 8px 24px rgba(59, 130, 246, 0.55);
+    }
+
+    .b-cv {
+      background: rgba(255, 255, 255, 0.08);
+      color: #ffffff;
+      border: 1px solid rgba(255, 255, 255, 0.2);
+      box-shadow: 0 4px 14px rgba(0, 0, 0, 0.15);
+    }
+
+    .b-cv:hover {
+      background: rgba(255, 255, 255, 0.16);
+      border-color: rgba(59, 130, 246, 0.5);
+      transform: translateY(-2px);
+      box-shadow: 0 6px 20px rgba(59, 130, 246, 0.3);
+    }
+
+    .b-cv svg {
+      transition: transform 0.25s ease;
+    }
+
+    .b-cv:hover svg {
+      transform: translateY(2px);
+    }
+
+    .b2 {
+      background: rgba(255, 255, 255, 0.04);
+      color: var(--t2);
+      border: 1px solid rgba(255, 255, 255, 0.1);
+    }
+
+    .b2:hover {
+      border-color: rgba(255, 255, 255, 0.25);
+      transform: translateY(-2px);
+    }
+
+    @keyframes hFade {
+      from { opacity: 0; transform: translateY(16px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    /* ── SECTIONS ── */
+    .sec {
+      padding: 88px 24px;
+    }
+
+    .sec-d {
+      background: var(--white);
+    }
+
+    .wrap {
+      max-width: 1040px;
+      margin: 0 auto;
+    }
+
+    .sec-h {
+      text-align: center;
+      margin-bottom: 52px;
+    }
+
+    .sec-lab {
+      font-size: 12.5px;
+      font-weight: 800;
+      color: var(--accent-dim);
+      letter-spacing: 0.08em;
+      margin-bottom: 8px;
+      display: inline-block;
+      text-transform: uppercase;
+    }
+
+    .sec-t {
+      font-size: clamp(24px, 3.8vw, 32px);
+      font-weight: 800;
+      color: var(--t5);
+      line-height: 1.25;
+      letter-spacing: -0.02em;
+    }
+
+    .sec-t::after {
+      content: '';
+      display: block;
+      width: 40px;
+      height: 3px;
+      background: var(--accent);
+      border-radius: 2px;
+      margin: 14px auto 0;
+    }
+
+    /* ── ABOUT & STAT CARDS ── */
+    .ab-g {
+      display: grid;
+      grid-template-columns: 1.15fr 1fr;
+      gap: 36px;
+      align-items: center;
+    }
+
+    .ab-p {
+      font-size: 15.5px;
+      line-height: 1.85;
+      color: var(--t6);
+      font-weight: 400;
+    }
+
+    .ab-p + .ab-p {
+      margin-top: 14px;
+    }
+
+    .ab-nums {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 16px;
+    }
+
+    .num-c {
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 22px 20px;
+      background: var(--card);
+      position: relative;
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      transition: all 0.28s cubic-bezier(0.16, 1, 0.3, 1);
+      box-shadow: 0 2px 8px rgba(0, 0, 0, 0.02);
+    }
+
+    .num-c::after {
+      content: '';
+      position: absolute;
+      top: 0;
+      right: 0;
+      left: 0;
+      height: 3px;
+      background: linear-gradient(90deg, #3b82f6, #60a5fa);
+      opacity: 0;
+      transition: opacity 0.25s ease;
+    }
+
+    .num-c:hover {
+      border-color: #bfdbfe;
+      box-shadow: 0 16px 36px -8px rgba(37, 99, 235, 0.12), 0 4px 12px rgba(0, 0, 0, 0.03);
+      transform: translateY(-4px);
+    }
+
+    .num-c:hover::after {
+      opacity: 1;
+    }
+
+    .num-top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      margin-bottom: 16px;
+    }
+
+    .num-ic {
+      width: 42px;
+      height: 42px;
+      border-radius: 10px;
+      background: #eff6ff;
+      border: 1px solid #dbeafe;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: var(--accent);
+      transition: all 0.25s ease;
+    }
+
+    .num-c:hover .num-ic {
+      background: var(--accent);
+      border-color: var(--accent);
+      color: #ffffff;
+      transform: scale(1.06);
+      box-shadow: 0 4px 12px rgba(37, 99, 235, 0.3);
+    }
+
+    .num-ic svg {
+      width: 20px;
+      height: 20px;
+    }
+
+    .num-tag {
+      font-size: 11px;
+      font-weight: 700;
+      color: var(--accent-dim);
+      background: #f0fdf4;
+      border: 1px solid #dcfce7;
+      color: #15803d;
+      padding: 3px 8px;
+      border-radius: 6px;
+    }
+
+    .num-v {
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      font-size: 34px;
+      font-weight: 800;
+      color: var(--t5);
+      letter-spacing: -0.03em;
+      line-height: 1;
+      margin-bottom: 6px;
+      direction: ltr !important;
+      unicode-bidi: isolate !important;
+      display: inline-flex;
+      align-items: baseline;
+      gap: 1px;
+    }
+
+    .num-digit {
+      font-variant-numeric: tabular-nums;
+    }
+
+    .num-plus, .num-unit, .num-slash {
+      color: var(--accent);
+      font-weight: 800;
+      font-size: 26px;
+    }
+
+    .num-l {
+      font-size: 14.5px;
+      color: var(--t5);
+      font-weight: 800;
+      margin-bottom: 3px;
+      line-height: 1.35;
+    }
+
+    .num-sub {
+      font-size: 12px;
+      color: var(--t4);
+      font-weight: 500;
+      line-height: 1.45;
+    }
+
+    /* ── EXPERIENCE TIMELINE ── */
+    .tl {
+      position: relative;
+      max-width: 860px;
+      margin: 0 auto;
+    }
+
+    .tl::before {
+      content: '';
+      position: absolute;
+      right: 0;
+      top: 12px;
+      bottom: 12px;
+      width: 2px;
+      background: linear-gradient(180deg, var(--accent) 0%, #cbd5e1 50%, transparent 100%);
+      border-radius: 1px;
+    }
+
+    html[dir="ltr"] .tl::before {
+      right: auto;
+      left: 0;
+      background: linear-gradient(180deg, var(--accent) 0%, #cbd5e1 50%, transparent 100%);
+    }
+
+    .tl-i {
+      position: relative;
+      padding-right: 40px;
+      padding-bottom: 40px;
+    }
+
+    html[dir="ltr"] .tl-i {
+      padding-right: 0;
+      padding-left: 40px;
+    }
+
+    .tl-i:last-child {
+      padding-bottom: 0;
+    }
+
+    .tl-dot {
+      position: absolute;
+      right: -7px;
+      top: 12px;
+      width: 16px;
+      height: 16px;
+      border-radius: 50%;
+      border: 3px solid var(--accent);
+      background: #ffffff;
+      z-index: 2;
+      transition: background 0.25s var(--ease), box-shadow 0.25s var(--ease), transform 0.25s var(--ease);
+    }
+
+    html[dir="ltr"] .tl-dot {
+      right: auto;
+      left: -7px;
+    }
+
+    .tl-i:hover .tl-dot {
+      background: var(--accent);
+      box-shadow: 0 0 0 6px var(--accent-glow);
+      transform: scale(1.15);
+    }
+
+    .tl-c {
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 28px 26px;
+      background: var(--card);
+      position: relative;
+      overflow: hidden;
+      transition: border-color 0.25s var(--ease), transform 0.25s var(--ease), box-shadow 0.25s var(--ease);
+    }
+
+    .tl-c::before {
+      content: '';
+      position: absolute;
+      top: 0;
+      right: 0;
+      width: 4px;
+      height: 0;
+      background: linear-gradient(180deg, var(--accent), var(--accent-dim));
+      transition: height 0.35s var(--ease);
+    }
+
+    html[dir="ltr"] .tl-c::before {
+      right: auto;
+      left: 0;
+    }
+
+    .tl-c:hover {
+      border-color: #93c5fd;
+      box-shadow: 0 14px 32px -6px rgba(59, 130, 246, 0.12), 0 4px 12px rgba(0, 0, 0, 0.03);
+      transform: translateY(-3px);
+    }
+
+    .tl-c:hover::before {
+      height: 100%;
+    }
+
+    .tl-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 12px;
+      margin-bottom: 16px;
+      flex-wrap: wrap;
+    }
+
+    .tl-title-group {
+      flex: 1;
+      min-width: 260px;
+    }
+
+    .tl-role {
+      font-size: 17.5px;
+      font-weight: 800;
+      color: var(--t5);
+      line-height: 1.35;
+      margin-bottom: 4px;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+
+    .tl-link {
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+      font-size: 13px;
+      font-weight: 700;
+      color: var(--accent);
+      text-decoration: none;
+      background: #eff6ff;
+      border: 1px solid #dbeafe;
+      padding: 2px 10px;
+      border-radius: 6px;
+      transition: all 0.2s ease;
+    }
+
+    .tl-link:hover {
+      background: var(--accent);
+      color: #ffffff;
+      border-color: var(--accent);
+    }
+
+    .tl-link svg {
+      width: 12px;
+      height: 12px;
+    }
+
+    .tl-meta {
+      font-size: 12px;
+      font-weight: 700;
+      color: var(--accent-dim);
+      background: #eff6ff;
+      border: 1px solid #dbeafe;
+      padding: 4px 14px;
+      border-radius: 100px;
+      white-space: nowrap;
+      flex-shrink: 0;
+    }
+
+    .tl-chips {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      flex-wrap: wrap;
+      margin-bottom: 18px;
+      padding-bottom: 14px;
+      border-bottom: 1px solid #f1f5f9;
+    }
+
+    .tl-chip {
+      font-size: 12px;
+      font-weight: 700;
+      color: var(--t6);
+      background: #f8fafc;
+      border: 1px solid #e2e8f0;
+      padding: 3px 10px;
+      border-radius: 6px;
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+    }
+
+    .tl-ul {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .tl-ul li {
+      font-size: 14px;
+      line-height: 1.65;
+      color: var(--t6);
+      padding-right: 22px;
+      position: relative;
+    }
+
+    html[dir="ltr"] .tl-ul li {
+      padding-right: 0;
+      padding-left: 22px;
+    }
+
+    .tl-ul li::before {
+      content: '';
+      position: absolute;
+      right: 0;
+      top: 7px;
+      width: 6px;
+      height: 6px;
+      border-radius: 50%;
+      background: var(--accent);
+    }
+
+    html[dir="ltr"] .tl-ul li::before {
+      right: auto;
+      left: 0;
+    }
+
+    .tl-ul li strong {
+      color: var(--t5);
+      font-weight: 700;
+    }
+
+    /* ── SKILLS SECTION ── */
+    .sk-g {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 20px;
+    }
+
+    .sk-c {
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 26px 22px;
+      background: var(--card);
+      position: relative;
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      transition: all 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+      box-shadow: 0 2px 10px rgba(0, 0, 0, 0.02);
+    }
+
+    .sk-c::before {
+      content: '';
+      position: absolute;
+      top: 0;
+      right: 0;
+      left: 0;
+      height: 3px;
+      background: linear-gradient(90deg, #3b82f6, #60a5fa, #93c5fd);
+      opacity: 0;
+      transform: scaleX(0);
+      transform-origin: right;
+      transition: transform 0.35s cubic-bezier(0.16, 1, 0.3, 1), opacity 0.25s ease;
+    }
+
+    html[dir="ltr"] .sk-c::before {
+      transform-origin: left;
+    }
+
+    .sk-c:hover {
+      border-color: #bfdbfe;
+      transform: translateY(-5px);
+      box-shadow: 0 16px 36px -8px rgba(37, 99, 235, 0.12), 0 4px 14px rgba(0, 0, 0, 0.03);
+    }
+
+    .sk-c:hover::before {
+      opacity: 1;
+      transform: scaleX(1);
+    }
+
+    .sk-top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      margin-bottom: 16px;
+    }
+
+    .sk-ic {
+      width: 44px;
+      height: 44px;
+      border-radius: 12px;
+      background: #eff6ff;
+      border: 1px solid #dbeafe;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      transition: all 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+    }
+
+    .sk-c:hover .sk-ic {
+      background: linear-gradient(135deg, #3b82f6 0%, #2563eb 100%);
+      border-color: #2563eb;
+      transform: scale(1.08) rotate(3deg);
+      box-shadow: 0 6px 16px rgba(37, 99, 235, 0.35);
+    }
+
+    .sk-ic svg {
+      width: 22px;
+      height: 22px;
+      color: var(--accent);
+      transition: color 0.25s ease;
+    }
+
+    .sk-c:hover .sk-ic svg {
+      color: #ffffff;
+    }
+
+    .sk-badge {
+      font-size: 11px;
+      font-weight: 700;
+      color: var(--accent-dim);
+      background: #eff6ff;
+      border: 1px solid #dbeafe;
+      padding: 3px 9px;
+      border-radius: 6px;
+      letter-spacing: 0.02em;
+    }
+
+    .sk-c h3 {
+      font-size: 16px;
+      font-weight: 800;
+      color: var(--t5);
+      margin-bottom: 8px;
+      line-height: 1.35;
+    }
+
+    .sk-c p {
+      font-size: 13.5px;
+      color: var(--t6);
+      line-height: 1.65;
+      margin-bottom: 16px;
+      flex: 1;
+    }
+
+    .sk-tags {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      flex-wrap: wrap;
+      padding-top: 12px;
+      border-top: 1px solid #f1f5f9;
+    }
+
+    .sk-tag {
+      font-size: 11px;
+      font-weight: 700;
+      color: var(--t6);
+      background: #f8fafc;
+      border: 1px solid #e2e8f0;
+      padding: 2px 8px;
+      border-radius: 4px;
+      transition: all 0.2s ease;
+    }
+
+    .sk-c:hover .sk-tag {
+      background: #eff6ff;
+      border-color: #dbeafe;
+      color: var(--accent-dim);
+    }
+
+    /* ── EDUCATION & LANGUAGES ── */
+    .inf-g {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 24px;
+    }
+
+    .inf-c {
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 32px 28px;
+      background: var(--card);
+      transition: border-color 0.25s var(--ease), transform 0.25s var(--ease), box-shadow 0.25s var(--ease);
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+
+    .inf-c:hover {
+      border-color: #93c5fd;
+      box-shadow: 0 8px 24px var(--accent-glow);
+      transform: translateY(-3px);
+    }
+
+    .inf-h-wrap {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      margin-bottom: 22px;
+      padding-bottom: 16px;
+      border-bottom: 1px solid #f1f5f9;
+    }
+
+    .inf-ic {
+      width: 42px;
+      height: 42px;
+      border-radius: 10px;
+      background: #eff6ff;
+      border: 1px solid #dbeafe;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+
+    .inf-ic svg {
+      width: 22px;
+      height: 22px;
+      color: var(--accent-dim);
+    }
+
+    .inf-h {
+      font-size: 18px;
+      font-weight: 800;
+      color: var(--t5);
+      margin: 0;
+    }
+
+    .edu-main {
+      margin-bottom: 16px;
+    }
+
+    .edu-title {
+      font-size: 16.5px;
+      font-weight: 800;
+      color: var(--t5);
+      margin-bottom: 4px;
+    }
+
+    .edu-loc {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      font-size: 12.5px;
+      font-weight: 600;
+      color: var(--accent-dim);
+      background: #eff6ff;
+      border: 1px solid #dbeafe;
+      padding: 3px 12px;
+      border-radius: 100px;
+    }
+
+    .edu-list {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      margin-top: 14px;
+    }
+
+    .edu-list li {
+      font-size: 13.5px;
+      color: var(--t6);
+      line-height: 1.6;
+      display: flex;
+      align-items: flex-start;
+      gap: 10px;
+    }
+
+    .edu-list li svg {
+      width: 16px;
+      height: 16px;
+      color: var(--accent-dim);
+      flex-shrink: 0;
+      margin-top: 3px;
+    }
+
+    .lang-item {
+      padding: 14px 0;
+    }
+
+    .lang-item:first-child {
+      padding-top: 0;
+    }
+
+    .lang-item + .lang-item {
+      border-top: 1px solid #f1f5f9;
+    }
+
+    .lang-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 8px;
+    }
+
+    .lang-name {
+      font-size: 15.5px;
+      font-weight: 800;
+      color: var(--t5);
+    }
+
+    .lang-badge {
+      font-size: 11.5px;
+      font-weight: 700;
+      color: var(--accent-dim);
+      background: #eff6ff;
+      border: 1px solid #dbeafe;
+      padding: 2px 10px;
+      border-radius: 100px;
+    }
+
+    .lang-desc {
+      font-size: 12.5px;
+      color: var(--t4);
+      margin-bottom: 10px;
+      line-height: 1.5;
+    }
+
+    .lang-bar {
+      width: 100%;
+      height: 6px;
+      background: #e2e8f0;
+      border-radius: 100px;
+      overflow: hidden;
+    }
+
+    .lang-fill {
+      height: 100%;
+      background: linear-gradient(90deg, #2563eb, #3b82f6);
+      border-radius: 100px;
+      transition: width 0.8s var(--ease);
+    }
+
+    /* ── CTA SECTION ── */
+    .cta {
+      background: var(--c1);
+      padding: 50px 20px 42px;
+      text-align: center;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .cta::before {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background-image:
+        linear-gradient(rgba(59, 130, 246, 0.08) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(59, 130, 246, 0.08) 1px, transparent 1px);
+      background-size: 40px 40px;
+      pointer-events: none;
+      mask-image: radial-gradient(circle at center, black 40%, transparent 80%);
+      -webkit-mask-image: radial-gradient(circle at center, black 40%, transparent 80%);
+    }
+
+    .cta-w {
+      max-width: 580px;
+      margin: 0 auto;
+      position: relative;
+      z-index: 2;
+    }
+
+    .cta-t {
+      font-size: clamp(23px, 4vw, 30px);
+      font-weight: 800;
+      color: #ffffff;
+      line-height: 1.3;
+      margin-bottom: 14px;
+      letter-spacing: -0.02em;
+    }
+
+    
+    
+
+    .cta-p {
+      font-size: 15.5px;
+      color: var(--t2);
+      margin-bottom: 34px;
+      line-height: 1.7;
+    }
+
+    .ct-cards {
+      display: flex;
+      justify-content: center;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+
+    .ct-c {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      background: rgba(255, 255, 255, 0.06);
+      border: 1px solid rgba(255, 255, 255, 0.14);
+      border-radius: 100px;
+      padding: 10px 20px;
+      color: #ffffff;
+      text-decoration: none;
+      font-size: 13.5px;
+      font-weight: 700;
+      transition: all 0.25s var(--ease);
+      position: relative;
+    }
+
+    .ct-c:hover {
+      background: rgba(255, 255, 255, 0.12);
+      border-color: rgba(59, 130, 246, 0.5);
+      color: #ffffff;
+      transform: translateY(-2px);
+      box-shadow: 0 6px 20px rgba(59, 130, 246, 0.25);
+    }
+
+    .ct-c svg {
+      width: 16px;
+      height: 16px;
+      opacity: 0.9;
+    }
+
+    .ct-main-link {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      color: inherit;
+      text-decoration: none;
+    }
+
+    .ct-copy-btn {
+      background: rgba(255, 255, 255, 0.1);
+      border: 1px solid rgba(255, 255, 255, 0.15);
+      color: #ffffff;
+      width: 28px;
+      height: 28px;
+      border-radius: 50%;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      cursor: pointer;
+      margin-right: 4px;
+      transition: all 0.2s ease;
+    }
+
+    html[dir="ltr"] .ct-copy-btn {
+      margin-right: 0;
+      margin-left: 4px;
+    }
+
+    .ct-copy-btn:hover {
+      background: var(--accent);
+      border-color: var(--accent);
+      transform: scale(1.1);
+    }
+
+    .ct-copy-btn svg {
+      width: 13px;
+      height: 13px;
+      opacity: 1;
+    }
+
+    .ct-wa {
+      background: rgba(37, 211, 102, 0.12);
+      border-color: rgba(37, 211, 102, 0.3);
+      color: #4ade80;
+    }
+
+    .ct-wa:hover {
+      background: #25d366;
+      border-color: #25d366;
+      color: #ffffff;
+      box-shadow: 0 6px 22px rgba(37, 211, 102, 0.4);
+    }
+
+    .ct-t3n {
+      background: rgba(56, 189, 248, 0.12);
+      border-color: rgba(56, 189, 248, 0.35);
+      color: #38bdf8;
+    }
+    .ct-t3n:hover {
+      background: rgba(56, 189, 248, 0.22);
+      border-color: rgba(56, 189, 248, 0.6);
+      color: #ffffff;
+      box-shadow: 0 0 18px rgba(56, 189, 248, 0.35);
+    }
+    .ct-li {
+      background: rgba(10, 102, 194, 0.15);
+      border-color: rgba(10, 102, 194, 0.35);
+      color: #38bdf8;
+    }
+    .ct-li:hover {
+      background: rgba(10, 102, 194, 0.28);
+      border-color: rgba(56, 189, 248, 0.6);
+      color: #ffffff;
+      box-shadow: 0 0 18px rgba(10, 102, 194, 0.4);
+    }
+    .ct-cv {
+      background: linear-gradient(135deg, rgba(59, 130, 246, 0.15), rgba(37, 99, 235, 0.25));
+      border-color: rgba(59, 130, 246, 0.4);
+      color: #ffffff;
+    }
+
+    .ct-cv:hover {
+      background: linear-gradient(135deg, #3b82f6, #2563eb);
+      border-color: #2563eb;
+      box-shadow: 0 6px 22px rgba(59, 130, 246, 0.5);
+    }
+
+    /* ── EXECUTIVE MINIMAL TOAST NOTIFICATION ── */
+    .toast {
+      position: fixed;
+      bottom: 28px;
+      left: 50%;
+      transform: translateX(-50%) translateY(14px);
+      z-index: 999;
+      background: #090d16;
+      border: 1px solid #1e293b;
+      border-radius: 8px;
+      padding: 9px 16px;
+      box-shadow: 0 12px 28px -4px rgba(0, 0, 0, 0.5), 0 4px 10px rgba(0, 0, 0, 0.3);
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      font-size: 13px;
+      font-weight: 600;
+      color: #f8fafc;
+      opacity: 0;
+      pointer-events: none;
+      transition: transform 0.28s cubic-bezier(0.16, 1, 0.3, 1), opacity 0.25s ease;
+    }
+
+    .toast.show {
+      opacity: 1;
+      transform: translateX(-50%) translateY(0);
+      pointer-events: auto;
+    }
+
+    .toast svg {
+      width: 15px;
+      height: 15px;
+      color: #10b981;
+      flex-shrink: 0;
+    }
+
+    /* ── SCROLL TO TOP BUTTON ── */
+    .s-top {
+      position: fixed;
+      bottom: 28px;
+      left: 28px;
+      width: 42px;
+      height: 42px;
+      border-radius: 50%;
+      background: rgba(15, 23, 42, 0.85);
+      backdrop-filter: blur(16px);
+      -webkit-backdrop-filter: blur(16px);
+      border: 1px solid rgba(255, 255, 255, 0.14);
+      color: #ffffff;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      cursor: pointer;
+      z-index: 90;
+      opacity: 0;
+      transform: translateY(16px);
+      pointer-events: none;
+      box-shadow: 0 4px 20px rgba(0, 0, 0, 0.35);
+      transition: opacity 0.3s var(--ease), transform 0.3s var(--ease), background 0.2s ease, border-color 0.2s ease;
+    }
+
+    html[dir="ltr"] .s-top {
+      left: auto;
+      right: 28px;
+    }
+
+    .s-top.show {
+      opacity: 1;
+      transform: translateY(0);
+      pointer-events: auto;
+    }
+
+    .s-top:hover {
+      background: var(--accent);
+      border-color: var(--accent);
+      transform: translateY(-2px);
+      box-shadow: 0 6px 22px rgba(59, 130, 246, 0.45);
+    }
+
+    .s-top svg {
+      width: 18px;
+      height: 18px;
+      transition: transform 0.2s ease;
+    }
+
+    .s-top:hover svg {
+      transform: translateY(-2px);
+    }
+
+    /* ── FOOTER ── */
+    .ft {
+      background: #060911;
+      padding: 24px;
+      text-align: center;
+      border-top: 1px solid rgba(255, 255, 255, 0.06);
+    }
+
+    .ft p {
+      font-size: 13px;
+      color: var(--t4);
+      font-weight: 500;
+    }
+
+    /* ── NATURAL ORGANIC SCROLL REVEAL ── */
+    .rv {
+      opacity: 0;
+      transform: translateY(16px);
+      transition: opacity 0.55s var(--ease), transform 0.55s var(--ease);
+      will-change: opacity, transform;
+    }
+
+    .rv.v {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    .rv-d1 { transition-delay: 0.06s; }
+    .rv-d2 { transition-delay: 0.12s; }
+    .rv-d3 { transition-delay: 0.18s; }
+
+    /* ── RESPONSIVE ── */
+    @media (max-width: 860px) {
+      .n-r { display: none; }
+      .n-m { display: block; }
+      .sec, .cta { padding-right: 20px; padding-left: 20px; }
+      .ab-g { grid-template-columns: 1fr; gap: 28px; }
+      .sk-g { grid-template-columns: 1fr 1fr; }
+      .inf-g { grid-template-columns: 1fr; }
+      .tl::before { right: -2px; }
+      html[dir="ltr"] .tl::before { left: -2px; right: auto; }
+      .tl-dot { right: -8px; }
+      html[dir="ltr"] .tl-dot { left: -8px; right: auto; }
+      .tl-i { padding-right: 26px; }
+      html[dir="ltr"] .tl-i { padding-left: 26px; padding-right: 0; }
+    }
+
+    @media (max-width: 580px) {
+      .sk-g { grid-template-columns: 1fr; }
+      .h-btns { flex-direction: column; width: 100%; }
+      .h-btns .b { width: 100%; justify-content: center; }
+      .ct-cards { flex-direction: column; align-items: stretch; }
+      .ct-c { justify-content: center; }
+      .ab-nums { grid-template-columns: 1fr 1fr; }
+    }
+
+    /* Mobile Overlay */
+    .mo {
+      position: fixed;
+      inset: 0;
+      background: rgba(9, 13, 22, 0.98);
+      backdrop-filter: blur(24px);
+      z-index: 95;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 12px;
+      opacity: 0;
+      pointer-events: none;
+      transition: opacity 0.3s var(--ease);
+    }
+
+    .mo.op {
+      opacity: 1;
+      pointer-events: all;
+    }
+
+    .mo a {
+      color: #fff;
+      text-decoration: none;
+      font-size: 19px;
+      font-weight: 700;
+      padding: 12px 30px;
+      border-radius: 8px;
+      transition: color 0.2s var(--ease);
+    }
+
+    .mo a:hover {
+      background: rgba(255, 255, 255, 0.08);
+      color: var(--accent);
+    }
+
+    .mo-lang {
+      margin-top: 10px;
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: rgba(59, 130, 246, 0.15);
+      border: 1px solid rgba(59, 130, 246, 0.3);
+      color: #fff;
+      padding: 10px 24px;
+      border-radius: 8px;
+      font-size: 15px;
+      font-weight: 700;
+      cursor: pointer;
+    }
+
+    .mo-x {
+      position: absolute;
+      top: 20px;
+      left: 20px;
+      background: 0;
+      border: 0;
+      color: #fff;
+      cursor: pointer;
+      padding: 8px;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- FLOATING GLASS CAPSULE NAVIGATION -->
+  <div class="n-container">
+    <nav class="n-island" id="nv">
+      <div class="n-side n-side-start">
+        <a href="#" class="n-l"><span data-i18n="logoName">ماجد</span><span>.</span></a>
+      </div>
+
+      <ul class="n-r">
+        <li><a href="#about" data-i18n="navAbout">نبذة عني</a></li>
+        <li><a href="#exp" data-i18n="navExp">الخبرات</a></li>
+        <li><a href="#sk" data-i18n="navSkills">المهارات</a></li>
+        <li><a href="#edu" data-i18n="navEdu">التعليم</a></li>
+      </ul>
+
+      <div class="n-side n-side-end">
+        <!-- Language Switcher Desktop -->
+        <button id="langBtn" class="n-lang" onclick="toggleLanguage()" aria-label="تبديل اللغة / Switch Language">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/>
+            <path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10z"/>
+          </svg>
+          <span id="langBtnText">English</span>
+        </button>
+        <a href="#cta" class="n-cta" data-i18n="navContact">تواصل معي</a>
+      </div>
+
+      <button class="n-m" onclick="document.getElementById('mo').classList.add('op')" aria-label="القائمة">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><line x1="4" y1="7" x2="20" y2="7"/><line x1="4" y1="12" x2="20" y2="12"/><line x1="4" y1="17" x2="20" y2="17"/></svg>
+      </button>
+    </nav>
+  </div>
+
+  <!-- Mobile Menu -->
+  <div class="mo" id="mo">
+    <button class="mo-x" onclick="this.parentElement.classList.remove('op')">
+      <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+    </button>
+    <a href="#about" onclick="this.parentElement.classList.remove('op')" data-i18n="navAbout">نبذة عني</a>
+    <a href="#exp" onclick="this.parentElement.classList.remove('op')" data-i18n="navExp">الخبرات</a>
+    <a href="#sk" onclick="this.parentElement.classList.remove('op')" data-i18n="navSkills">المهارات</a>
+    <a href="#edu" onclick="this.parentElement.classList.remove('op')" data-i18n="navEdu">التعليم</a>
+    <a href="#cta" onclick="this.parentElement.classList.remove('op')" data-i18n="navContact">تواصل معي</a>
+    <button class="mo-lang" onclick="toggleLanguage(); document.getElementById('mo').classList.remove('op');">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10z"/></svg>
+      <span id="moLangBtnText">English</span>
+    </button>
+  </div>
+
+  <!-- HERO -->
+  <section class="hero" id="top">
+    <div class="h-wrap">
+      <div class="h-badge-box">
+        <span class="h-badge-code">&lt;/&gt;</span>
+        <span data-i18n="heroBadge">فني دعم تقني &bull; صيانة حاسب وأنظمة مكتبية</span>
+      </div>
+      <h1 class="h-name" data-i18n="heroName">ماجد فهد محمد البلوي</h1>
+      <p class="h-sub" data-i18n="heroSub">
+        <strong>فني دعم تقني وصيانة حاسب</strong> ومساعد إداري وإدارة أنظمة مكتبية
+        <br>كفاءة تقنية وإدارية تجمع بين صيانة عتاد الحاسب، حزم Microsoft 365 و Google Workspace، والتأهيل المهني
+      </p>
+      <div class="h-btns">
+        <a href="#cta" class="b b1">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><rect x="2" y="4" width="20" height="16" rx="2"/><polyline points="22,4 12,13 2,4"/></svg>
+          <span data-i18n="heroBtnContact">تواصل معي</span>
+        </a>
+        <a href="#exp" class="b b2">
+          <span data-i18n="heroBtnExp">استعرض خبراتي</span>
+        </a>
+      </div>
+      <div class="h-tech-strip">
+        <span class="tech-pill">Hardware Troubleshooting</span>
+        <span class="tech-pill">Windows OS &amp; Tweaks</span>
+        <span class="tech-pill">Microsoft 365</span>
+        <span class="tech-pill">Google Workspace</span>
+        <span class="tech-pill">HR &amp; Office Operations</span>
+        <span class="tech-pill">PC Assembly &amp; Diagnostics</span>
+        <span class="tech-pill">Data Archiving</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section class="sec sec-d" id="about">
+    <div class="wrap">
+      <div class="sec-h rv">
+        <span class="sec-lab" data-i18n="aboutLabel">نبذة عني</span>
+        <h2 class="sec-t" data-i18n="aboutTitle">من أنا</h2>
+      </div>
+      <div class="ab-g">
+        <div class="rv rv-d1">
+          <p class="ab-p" data-i18n="aboutP1">متخصص في الدعم الفني وتطوير واجهات الويب وحلول التجارة الإلكترونية. أمتلك خبرة عملية لأكثر من 4 سنوات في التعامل مع أنظمة التشغيل وحل المشكلات التقنية وتوظيف أدوات الذكاء الاصطناعي لرفع كفاءة وسرعة العمل.</p>
+          <p class="ab-p" data-i18n="aboutP2">أسست وأدرت متجر ومنصة t3n الرقمية وحققت مبيعات تجاوزت 10,000 ريال سعودي بأكثر من 100 تقييم إيجابي موثق، مع إتقان كامل لأتمتة العمليات عبر بوتات Discord، وإدارة بوابات الدفع الإلكتروني، وحل مشكلات الأنظمة بكفاءة عالية.</p>
+        </div>
+        <div class="ab-nums rv rv-d2">
+          <!-- Stat 1 -->
+          <div class="num-c">
+            <div class="num-top">
+              <div class="num-ic">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="7" width="20" height="14" rx="2"/><path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"/></svg>
+              </div>
+              <span class="num-tag">خبرة عملية</span>
+            </div>
+            <div>
+              <div class="num-v" dir="ltr">
+                <span class="num-digit">4</span><span class="num-plus">+</span>
+              </div>
+              <div class="num-l" data-i18n="stat1Title">سنوات خبرة</div>
+              <div class="num-sub" data-i18n="stat1Sub">في تطوير الويب والدعم الفني</div>
+            </div>
+          </div>
+
+          <!-- Stat 2 -->
+          <div class="num-c">
+            <div class="num-top">
+              <div class="num-ic">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+              </div>
+              <span class="num-tag">تقييم موثق</span>
+            </div>
+            <div>
+              <div class="num-v" dir="ltr">
+                <span class="num-digit">100</span><span class="num-plus">+</span>
+              </div>
+              <div class="num-l" data-i18n="stat2Title">عميل موثق</div>
+              <div class="num-sub" data-i18n="stat2Sub">تقييمات إيجابية معتمدة</div>
+            </div>
+          </div>
+
+          <!-- Stat 3 -->
+          <div class="num-c">
+            <div class="num-top">
+              <div class="num-ic">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="23 6 13.5 15.5 8.5 10.5 1 18"/><polyline points="17 6 23 6 23 12"/></svg>
+              </div>
+              <span class="num-tag">منصة t3n</span>
+            </div>
+            <div>
+              <div class="num-v" dir="ltr">
+                <span class="num-digit">10K</span><span class="num-plus">+</span>
+              </div>
+              <div class="num-l" data-i18n="stat3Title">ريال مبيعات وإنجاز</div>
+              <div class="num-sub" data-i18n="stat3Sub">عبر متجر ومنصة t3n</div>
+            </div>
+          </div>
+
+          <!-- Stat 4 -->
+          <div class="num-c">
+            <div class="num-top">
+              <div class="num-ic">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+              </div>
+              <span class="num-tag">جاهزية دائمة</span>
+            </div>
+            <div>
+              <div class="num-v" dir="ltr">
+                <span class="num-digit">24</span><span class="num-slash">/</span><span class="num-digit">7</span>
+              </div>
+              <div class="num-l" data-i18n="stat4Title">استجابة ودعم مستمر</div>
+              <div class="num-sub" data-i18n="stat4Sub">جاهزية لحل المشكلات</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- EXPERIENCE -->
+  <section class="sec" id="exp">
+    <div class="wrap">
+      <div class="sec-h rv">
+        <span class="sec-lab" data-i18n="expLabel">الخبرات</span>
+        <h2 class="sec-t" data-i18n="expTitle">المشاريع والخبرات العملية</h2>
+      </div>
+      <div class="tl">
+        <!-- Experience 1 -->
+        <div class="tl-i rv rv-d1">
+          <div class="tl-dot"></div>
+          <div class="tl-c">
+            <div class="tl-top">
+              <div class="tl-title-group">
+                <h3 class="tl-role" data-i18n="exp1Role">فني صيانة حاسب ودعم فني (Computer Hardware &amp; IT Support)</h3>
+              </div>
+              <span class="tl-meta" data-i18n="exp1Meta">تبوك، السعودية | عمل حر وتطبيقي</span>
+            </div>
+
+            <div class="tl-chips">
+              <span class="tl-chip"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><rect x="2" y="3" width="20" height="14" rx="2"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/></svg> Hardware Troubleshooting</span>
+              <span class="tl-chip"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg> Windows Setup &amp; Drivers</span>
+              <span class="tl-chip"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg> Component Assembly &amp; Cooling</span>
+              <span class="tl-chip"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><polyline points="20 6 9 17 4 12"/></svg> Rapid Technical Support</span>
+            </div>
+
+            <ul class="tl-ul">
+              <li data-i18n="exp1_1"><strong>تشخيص وإصلاح أعطال العتاد:</strong> تشخيص الأعطال الميكانيكية والتقنية (Hardware Troubleshooting) واستبدال وترقية المكونات الداخلية للأجهزة.</li>
+              <li data-i18n="exp1_2"><strong>تهيئة وتثبيت أنظمة التشغيل:</strong> تثبيت وتحديث أنظمة Windows، برامج الحماية، وتعريفات الأجهزة وضبط الإعدادات لتحقيق الأداء المثالي.</li>
+              <li data-i18n="exp1_3"><strong>فحص وتجميع الأجهزة:</strong> فحص توافق القطع، تنظيف المكونات، وفحص أنظمة التبريد بدقة واحترافية عالية.</li>
+              <li data-i18n="exp1_4"><strong>استكشاف وحل المشكلات الطارئة:</strong> تقديم الدعم الفني المباشر واستكشاف المشكلات البرمجية والفنية وتقديم الحلول السريعة للمستخدمين بكفاءة عالية.</li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- Experience 2 -->
+        <div class="tl-i rv rv-d2">
+          <div class="tl-dot"></div>
+          <div class="tl-c">
+            <div class="tl-top">
+              <div class="tl-title-group">
+                <h3 class="tl-role" data-i18n="exp2Role">الدعم الإداري وتطبيقات المكاتب الرقمية (Office &amp; HR Operations)</h3>
+              </div>
+              <span class="tl-meta" data-i18n="exp2Meta">تأهيل مكتبي وتدريب تطبيقي</span>
+            </div>
+
+            <div class="tl-chips">
+              <span class="tl-chip"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="10"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10z"/></svg> Google Workspace</span>
+              <span class="tl-chip"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><rect x="2" y="3" width="20" height="14" rx="2"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/></svg> Microsoft Office (Word/Excel/PPT)</span>
+              <span class="tl-chip"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/></svg> Digital Archiving &amp; Entry</span>
+              <span class="tl-chip"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg> HR Operations Support</span>
+            </div>
+
+            <ul class="tl-ul">
+              <li data-i18n="exp2_1"><strong>إدارة وتنظيم الوثائق والملفات:</strong> استخدام أدوات Google Workspace (Docs, Sheets, Drive, Forms) لأرشفة ومشاركة الملفات السحابية.</li>
+              <li data-i18n="exp2_2"><strong>إعداد وتنسيق الجداول والتقارير:</strong> إنشاء وتنسيق النماذج والتقارير عبر حزمة Microsoft Office (Excel, Word, PowerPoint) باحترافية.</li>
+              <li data-i18n="exp2_3"><strong>أرشفة البيانات الرقمية:</strong> إدخال وتدقيق السجلات والمعلومات بدقة وسرعة فائقة التزاماً بمعايير الموارد البشرية وإدارة المكاتب.</li>
+              <li data-i18n="exp2_4"><strong>التأهيل المهني والدورات:</strong> إتمام دورة مهام الموارد البشرية (HR Operations) والتأهيل العملي في برامج وتطبيقات المعهد التقني.</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SKILLS -->
+  <section class="sec sec-d" id="sk">
+    <div class="wrap">
+      <div class="sec-h rv">
+        <span class="sec-lab" data-i18n="skillsLabel">المهارات</span>
+        <h2 class="sec-t" data-i18n="skillsTitle">المهارات التقنية والمهنية</h2>
+      </div>
+      <div class="sk-g">
+        <!-- 1. صيانة العتاد والحاسب -->
+        <div class="sk-c rv rv-d1">
+          <div>
+            <div class="sk-top">
+              <div class="sk-ic">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <rect x="2" y="3" width="20" height="14" rx="2"/>
+                  <line x1="8" y1="21" x2="16" y2="21"/>
+                  <line x1="12" y1="17" x2="12" y2="21"/>
+                </svg>
+              </div>
+              <span class="sk-badge">Hardware &amp; PC</span>
+            </div>
+            <h3 data-i18n="sk1Title">صيانة العتاد والحاسب</h3>
+            <p data-i18n="sk1Desc">فك وتركيب القطع، تشخيص الأعطال الميكانيكية والكهربائية وترقية مكونات الأجهزة.</p>
+          </div>
+          <div class="sk-tags">
+            <span class="sk-tag">Hardware Troubleshooting</span>
+            <span class="sk-tag">Component Upgrades</span>
+            <span class="sk-tag">PC Assembly</span>
+          </div>
+        </div>
+
+        <!-- 2. برمجيات Microsoft -->
+        <div class="sk-c rv rv-d2">
+          <div>
+            <div class="sk-top">
+              <div class="sk-ic">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/>
+                  <polyline points="14 2 14 8 20 8"/>
+                  <line x1="16" y1="13" x2="8" y2="13"/>
+                  <line x1="16" y1="17" x2="8" y2="17"/>
+                </svg>
+              </div>
+              <span class="sk-badge">Microsoft 365</span>
+            </div>
+            <h3 data-i18n="sk2Title">برمجيات Microsoft Office</h3>
+            <p data-i18n="sk2Desc">إتقان برامج Word و Excel و PowerPoint وإعداد التقارير والنماذج الرقمية بدقة.</p>
+          </div>
+          <div class="sk-tags">
+            <span class="sk-tag">Microsoft Excel</span>
+            <span class="sk-tag">Microsoft Word</span>
+            <span class="sk-tag">PowerPoint</span>
+          </div>
+        </div>
+
+        <!-- 3. أدوات Google التقنية -->
+        <div class="sk-c rv rv-d3">
+          <div>
+            <div class="sk-top">
+              <div class="sk-ic">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M17.5 19H9a7 7 0 1 1 6.71-9h1.79a4.5 4.5 0 1 1 0 9Z"/>
+                </svg>
+              </div>
+              <span class="sk-badge">Cloud Productivity</span>
+            </div>
+            <h3 data-i18n="sk3Title">أدوات Google السحابية</h3>
+            <p data-i18n="sk3Desc">إدارة الملفات السحابية، مستندات Docs، جداول Sheets، والنماذج التفاعلية Forms.</p>
+          </div>
+          <div class="sk-tags">
+            <span class="sk-tag">Google Drive</span>
+            <span class="sk-tag">Google Sheets</span>
+            <span class="sk-tag">Google Docs &amp; Forms</span>
+          </div>
+        </div>
+
+        <!-- 4. أنظمة التشغيل Windows -->
+        <div class="sk-c rv rv-d1">
+          <div>
+            <div class="sk-top">
+              <div class="sk-ic">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <rect x="2" y="3" width="20" height="14" rx="3"/>
+                  <path d="M8 21h8"/>
+                  <path d="M12 17v4"/>
+                </svg>
+              </div>
+              <span class="sk-badge">OS &amp; Systems</span>
+            </div>
+            <h3 data-i18n="sk4Title">أنظمة التشغيل Windows</h3>
+            <p data-i18n="sk4Desc">تثبيت وتهيئة أنظمة Windows، صيانة النظام، وتثبيت تعريفات الملحقات والأجهزة.</p>
+          </div>
+          <div class="sk-tags">
+            <span class="sk-tag">Windows Setup</span>
+            <span class="sk-tag">System Maintenance</span>
+            <span class="sk-tag">Device Drivers</span>
+          </div>
+        </div>
+
+        <!-- 5. العمليات والموارد البشرية -->
+        <div class="sk-c rv rv-d2">
+          <div>
+            <div class="sk-top">
+              <div class="sk-ic">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/>
+                  <circle cx="9" cy="7" r="4"/>
+                  <path d="M23 21v-2a4 4 0 0 0-3-3.87"/>
+                  <path d="M16 3.13a4 4 0 0 1 0 7.75"/>
+                </svg>
+              </div>
+              <span class="sk-badge">HR &amp; Administration</span>
+            </div>
+            <h3 data-i18n="sk5Title">العمليات الإدارية والموارد البشرية</h3>
+            <p data-i18n="sk5Desc">أرشفة البيانات والسجلات الرقمية، تنظيم المهام الإدارية، وإدارة شؤون الموظفين.</p>
+          </div>
+          <div class="sk-tags">
+            <span class="sk-tag">HR Operations</span>
+            <span class="sk-tag">Data Archiving</span>
+            <span class="sk-tag">Office Administration</span>
+          </div>
+        </div>
+
+        <!-- 6. المهارات الشخصية والمهنية -->
+        <div class="sk-c rv rv-d3">
+          <div>
+            <div class="sk-top">
+              <div class="sk-ic">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
+                </svg>
+              </div>
+              <span class="sk-badge">Soft Skills</span>
+            </div>
+            <h3 data-i18n="sk6Title">المهارات الشخصية والمهنية</h3>
+            <p data-i18n="sk6Desc">الدقة والأمانة في التعامل مع البيانات، حل المشكلات، والعمل بروح الفريق الواحد وتحمل ضغوط العمل.</p>
+          </div>
+          <div class="sk-tags">
+            <span class="sk-tag">Problem Solving</span>
+            <span class="sk-tag">Team Collaboration</span>
+            <span class="sk-tag">Reliability &amp; Accuracy</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- EDUCATION & LANGUAGES -->
+  <section class="sec" id="edu">
+    <div class="wrap">
+      <div class="sec-h rv">
+        <span class="sec-lab" data-i18n="eduLabel">التعليم واللغات</span>
+        <h2 class="sec-t" data-i18n="eduTitle">المؤهلات</h2>
+      </div>
+      <div class="inf-g">
+        <!-- التعليم -->
+        <div class="inf-c rv rv-d1">
+          <div>
+            <div class="inf-h-wrap">
+              <div class="inf-ic">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M22 10v6M2 10l10-5 10 5-10 5z"/>
+                  <path d="M6 12v5c0 2 2 3 6 3s6-1 6-3v-5"/>
+                </svg>
+              </div>
+              <h3 class="inf-h" data-i18n="eduCardTitle">التعليم والمؤهلات</h3>
+            </div>
+            
+            <div class="edu-main">
+              <h4 class="edu-title" data-i18n="eduDegree">شهادة الثانوية العامة</h4>
+              <span class="edu-loc">
+                <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+                <span data-i18n="eduLoc">تبوك، المملكة العربية السعودية</span>
+              </span>
+            </div>
+
+            <ul class="edu-list">
+              <li>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+                <span data-i18n="eduPoint1"><strong>تأهيل معهد التقنية:</strong> برامج وتطبيقات فنية وتدريب تقني عملي على صيانة الأجهزة والأنظمة.</span>
+              </li>
+              <li>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+                <span data-i18n="eduPoint2"><strong>دورة مهام الموارد البشرية (HR Operations):</strong> تنظيم المهام الإدارية، إدخال وأرشفة البيانات وشؤون الموظفين.</span>
+              </li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- اللغات -->
+        <div class="inf-c rv rv-d2">
+          <div>
+            <div class="inf-h-wrap">
+              <div class="inf-ic">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <circle cx="12" cy="12" r="10"/>
+                  <line x1="2" y1="12" x2="22" y2="12"/>
+                  <path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10z"/>
+                </svg>
+              </div>
+              <h3 class="inf-h" data-i18n="langCardTitle">اللغات والكفاءة</h3>
+            </div>
+
+            <!-- العربية -->
+            <div class="lang-item">
+              <div class="lang-head">
+                <span class="lang-name" data-i18n="langAr">اللغة العربية</span>
+                <span class="lang-badge" data-i18n="langArBadge">اللغة الأم (إتقان تام)</span>
+              </div>
+              <p class="lang-desc" data-i18n="langArDesc">تواصل مهني متقن، صياغة تقارير وأدلة استخدام وتفاعل ممتاز مع العملاء.</p>
+              <div class="lang-bar">
+                <div class="lang-fill" style="width: 100%;"></div>
+              </div>
+            </div>
+
+            <!-- الإنجليزية -->
+            <div class="lang-item">
+              <div class="lang-head">
+                <span class="lang-name" data-i18n="langEn">اللغة الإنجليزية</span>
+                <span class="lang-badge" data-i18n="langEnBadge">مبتدئ</span>
+              </div>
+              <p class="lang-desc" data-i18n="langEnDesc">معرفة جيدة بالمصطلحات التقنية والبرمجية، قراءة التوثيقات، واستخدام واجهات البرامج.</p>
+              <div class="lang-bar">
+                <div class="lang-fill" style="width: 45%;"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="cta" id="cta">
+    <div class="cta-w rv">
+      <h2 class="cta-t" data-i18n="ctaTitle">عندك مشروع أو فرصة عمل؟</h2>
+      <p class="cta-p" data-i18n="ctaDesc">جاهز للتعاون وإنجاز العمل بكفاءة عالية. تواصل معي مباشرة.</p>
+      <div class="ct-cards">
+        <!-- Email with Copy Button -->
+        <div class="ct-c">
+          <a href="mailto:m9944106@gmail.com" class="ct-main-link">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><rect x="2" y="4" width="20" height="16" rx="2"/><polyline points="22,4 12,13 2,4"/></svg>
+            <span>m9944106@gmail.com</span>
+          </a>
+          <button class="ct-copy-btn" onclick="copyText('m9944106@gmail.com', 'email')" aria-label="نسخ البريد الإلكتروني" title="نسخ البريد">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="13" height="13" rx="2" ry="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>
+          </button>
+        </div>
+
+        <!-- Phone with Copy Button -->
+        <div class="ct-c">
+          <a href="tel:0509889347" class="ct-main-link">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+            <span style="direction: ltr;">0509889347</span>
+          </a>
+          <button class="ct-copy-btn" onclick="copyText('0509889347', 'phone')" aria-label="نسخ رقم الهاتف" title="نسخ الرقم">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="13" height="13" rx="2" ry="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>
+          </button>
+        </div>
+
+        <!-- WhatsApp Direct -->
+        <a href="https://wa.me/966509889347" target="_blank" rel="noopener noreferrer" class="ct-c ct-wa">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>
+          <span data-i18n="ctWhatsApp">واتساب مباشر</span>
+        </a>
+
+        <!-- Download CV PDF in Contact Section -->
+        <a href="majed_cv.pdf" download="majed_cv.pdf" class="ct-c ct-cv">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+          <span data-i18n="heroBtnCV">تحميل السيرة الذاتية (PDF)</span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  
+
+  <!-- EXECUTIVE TOAST NOTIFICATION -->
+  <div class="toast" id="toast">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+      <polyline points="20 6 9 17 4 12"/>
+    </svg>
+    <span id="toastMsg">تم نسخ البريد الإلكتروني بنجاح</span>
+  </div>
+
+  <!-- SCROLL TO TOP BUTTON -->
+  <button class="s-top" id="sTopBtn" onclick="window.scrollTo({ top: 0, behavior: 'smooth' })" aria-label="العودة لأعلى الصفحة / Scroll to top" title="العودة للأعلى">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M18 15l-6-6-6 6"/>
+    </svg>
+  </button>
+
+  <!-- JAVASCRIPT & BILINGUAL ENGINE -->
+  <script>
+    // ── SCROLL NAVBAR & SCROLL TO TOP ──
+    var nv = document.getElementById('nv');
+    var sTopBtn = document.getElementById('sTopBtn');
+    window.addEventListener('scroll', function() {
+      nv.classList.toggle('s', window.scrollY > 40);
+      if (sTopBtn) sTopBtn.classList.toggle('show', window.scrollY > 350);
+    });
+
+    // ── SCROLL REVEAL (Natural & Subtle) ──
+    var obs = new IntersectionObserver(function(entries) {
+      entries.forEach(function(entry) {
+        if (entry.isIntersecting) entry.target.classList.add('v');
+      });
+    }, { threshold: 0.08, rootMargin: '0px 0px -28px 0px' });
+    document.querySelectorAll('.rv').forEach(function(el) { obs.observe(el); });
+
+    // ── COPY TO CLIPBOARD + TOAST ──
+    function copyText(text, type) {
+      if (navigator.clipboard && window.isSecureContext) {
+        navigator.clipboard.writeText(text).then(showToast).catch(fallbackCopy);
+      } else {
+        fallbackCopy();
+      }
+
+      function fallbackCopy() {
+        var textArea = document.createElement("textarea");
+        textArea.value = text;
+        textArea.style.position = "fixed";
+        textArea.style.left = "-999999px";
+        document.body.appendChild(textArea);
+        textArea.focus();
+        textArea.select();
+        try {
+          document.execCommand('copy');
+          showToast();
+        } catch (err) {}
+        textArea.remove();
+      }
+
+      function showToast() {
+        var toast = document.getElementById('toast');
+        var toastMsg = document.getElementById('toastMsg');
+        var isAr = currentLang === 'ar';
+        if (type === 'email') {
+          toastMsg.textContent = isAr ? 'تم نسخ البريد الإلكتروني بنجاح' : 'Email copied to clipboard';
+        } else if (type === 'phone') {
+          toastMsg.textContent = isAr ? 'تم نسخ رقم الهاتف بنجاح' : 'Phone number copied to clipboard';
+        } else {
+          toastMsg.textContent = isAr ? 'تم النسخ بنجاح' : 'Copied to clipboard';
+        }
+        toast.classList.remove('show');
+        void toast.offsetWidth;
+        toast.classList.add('show');
+        clearTimeout(window.toastTimer);
+        window.toastTimer = setTimeout(function() {
+          toast.classList.remove('show');
+        }, 2800);
+      }
+    }
+
+    // ── BILINGUAL TRANSLATIONS DICTIONARY ──
+    var translations = {
+      ar: {
+        pageTitle: "ماجد فهد البلوي — فني دعم تقني وصيانة حاسب ومساعد إداري",
+        logoName: "ماجد",
+        langBtn: "English",
+        navAbout: "نبذة عني",
+        navExp: "الخبرات",
+        navSkills: "المهارات",
+        navEdu: "التعليم",
+        navContact: "تواصل معي",
+        heroBadge: "فني دعم تقني &bull; صيانة حاسب وأنظمة مكتبية",
+        heroName: "ماجد فهد محمد البلوي",
+        heroSub: "<strong>فني دعم تقني وصيانة حاسب</strong> ومساعد إداري وإدارة أنظمة مكتبية<br>كفاءة تقنية وإدارية تجمع بين صيانة عتاد الحاسب، حزم Microsoft 365 و Google Workspace، والتأهيل المهني",
+        heroBtnContact: "تواصل معي",
+        heroBtnCV: "تحميل السيرة الذاتية (PDF)",
+        heroBtnExp: "استعرض خبراتي",
+        ctWhatsApp: "واتساب مباشر",
+        aboutLabel: "نبذة عني",
+        aboutTitle: "من أنا",
+        aboutP1: "كفاءة تقنية وإدارية واعدة تجمع بين الخلفية الميدانية في صيانة عتاد الحاسب الآلي (Hardware & Maintenance) والتأهيل المهني من المعهد التقني.",
+        aboutP2: "إتقان تام لحلول وحزم العمل السحابية والمكتبية من Microsoft 365 و Google Workspace، مع قدرة عالية على تشخيص الأعطال التقنية والميكانيكية بدقة، إدارة وتنظيم البيانات، وإنجاز المهام الإدارية ودعم الموارد البشرية بكفاءة ومسؤولية ضمن بيئات العمل المختلفة.",
+        stat1Title: "صيانة عتاد متكاملة",
+        stat1Sub: "تشخيص وإصلاح الأجهزة",
+        stat2Title: "حزم العمل السحابية",
+        stat2Sub: "Microsoft & Google Workspace",
+        stat3Title: "الدعم الإداري الرقمي",
+        stat3Sub: "أرشفة وتنظيم السجلات",
+        stat4Title: "جاهزية ودقة عالية",
+        stat4Sub: "التزام وتحمل ضغوط العمل",
+        expLabel: "الخبرات",
+        expTitle: "المشاريع والخبرات العملية",
+        exp1Role: "فني صيانة حاسب ودعم فني (Computer Hardware & IT Support)",
+        exp1Meta: "تبوك، السعودية | عمل حر وتطبيقي",
+        exp1_1: "<strong>تشخيص وإصلاح أعطال العتاد:</strong> تشخيص الأعطال الميكانيكية والتقنية (Hardware Troubleshooting) واستبدال وترقية المكونات الداخلية للأجهزة.",
+        exp1_2: "<strong>تهيئة وتثبيت أنظمة التشغيل:</strong> تثبيت وتحديث أنظمة Windows، برامج الحماية، وتعريفات الأجهزة وضبط الإعدادات لتحقيق الأداء المثالي.",
+        exp1_3: "<strong>فحص وتجميع الأجهزة:</strong> فحص توافق القطع، تنظيف المكونات، وفحص أنظمة التبريد بدقة واحترافية عالية.",
+        exp1_4: "<strong>استكشاف وحل المشكلات الطارئة:</strong> تقديم الدعم الفني المباشر واستكشاف المشكلات البرمجية والفنية وتقديم الحلول السريعة للمستخدمين بكفاءة عالية.",
+        exp2Role: "الدعم الإداري وتطبيقات المكاتب الرقمية (Office & HR Operations)",
+        exp2Meta: "تأهيل مكتبي وتدريب تطبيقي",
+        exp2_1: "<strong>إدارة وتنظيم الوثائق والملفات:</strong> استخدام أدوات Google Workspace (Docs, Sheets, Drive, Forms) لأرشفة ومشاركة الملفات السحابية.",
+        exp2_2: "<strong>إعداد وتنسيق الجداول والتقارير:</strong> إنشاء وتنسيق النماذج والتقارير عبر حزمة Microsoft Office (Excel, Word, PowerPoint) باحترافية.",
+        exp2_3: "<strong>أرشفة البيانات الرقمية:</strong> إدخال وتدقيق السجلات والمعلومات بدقة وسرعة فائقة التزاماً بمعايير الموارد البشرية وإدارة المكاتب.",
+        exp2_4: "<strong>التأهيل المهني والدورات:</strong> إتمام دورة مهام الموارد البشرية (HR Operations) والتأهيل العملي في برامج وتطبيقات المعهد التقني.",
+        skillsLabel: "المهارات",
+        skillsTitle: "المهارات التقنية والمهنية",
+        sk1Title: "صيانة العتاد والحاسب",
+        sk1Desc: "فك وتركيب القطع، تشخيص الأعطال الميكانيكية والكهربائية وترقية مكونات الأجهزة.",
+        sk2Title: "برمجيات Microsoft Office",
+        sk2Desc: "إتقان برامج Word و Excel و PowerPoint وإعداد التقارير والنماذج الرقمية بدقة.",
+        sk3Title: "أدوات Google السحابية",
+        sk3Desc: "إدارة الملفات السحابية، مستندات Docs، جداول Sheets، والنماذج التفاعلية Forms.",
+        sk4Title: "أنظمة التشغيل Windows",
+        sk4Desc: "تثبيت وتهيئة أنظمة Windows، صيانة النظام، وتثبيت تعريفات الملحقات والأجهزة.",
+        sk5Title: "العمليات الإدارية والموارد البشرية",
+        sk5Desc: "أرشفة البيانات والسجلات الرقمية، تنظيم المهام الإدارية، وإدارة شؤون الموظفين.",
+        sk6Title: "المهارات الشخصية والمهنية",
+        sk6Desc: "الدقة والأمانة في التعامل مع البيانات، حل المشكلات، والعمل بروح الفريق الواحد وتحمل ضغوط العمل.",
+        eduLabel: "التعليم واللغات",
+        eduTitle: "المؤهلات",
+        eduCardTitle: "التعليم والمؤهلات",
+        eduDegree: "شهادة الثانوية العامة",
+        eduLoc: "تبوك، المملكة العربية السعودية",
+        eduPoint1: "<strong>تأهيل معهد التقنية:</strong> برامج وتطبيقات فنية وتدريب تقني عملي على صيانة الأجهزة والأنظمة.",
+        eduPoint2: "<strong>دورة مهام الموارد البشرية (HR Operations):</strong> تنظيم المهام الإدارية، إدخال وأرشفة البيانات وشؤون الموظفين.",
+        langCardTitle: "اللغات والكفاءة",
+        langAr: "اللغة العربية",
+        langArBadge: "اللغة الأم (إتقان تام)",
+        langArDesc: "تواصل مهني متقن، صياغة تقارير وأدلة استخدام وتفاعل ممتاز مع العملاء.",
+        langEn: "اللغة الإنجليزية",
+        langEnBadge: "مبتدئ",
+        langEnDesc: "معرفة جيدة بالمصطلحات التقنية والبرمجية، قراءة التوثيقات، واستخدام واجهات البرامج.",
+        ctaTitle: "عندك مشروع أو فرصة عمل؟",
+        ctaDesc: "جاهز للتعاون وإنجاز العمل بكفاءة عالية. تواصل معي مباشرة."
+      },
+      en: {
+        pageTitle: "Majed Fahad Albalawi — IT Support Technician & Administrative Assistant",
+        logoName: "Majed",
+        langBtn: "العربية",
+        navAbout: "About",
+        navExp: "Experience",
+        navSkills: "Skills",
+        navEdu: "Education",
+        navContact: "Contact Me",
+        heroBadge: "IT Support &bull; Hardware &amp; Office Systems",
+        heroName: "Majed Fahad Mohammed Albalawi",
+        heroSub: "<strong>IT Support &amp; Hardware Technician</strong> &amp; Administrative Assistant<br>Technical and administrative proficiency combining computer hardware maintenance, Microsoft 365 &amp; Google Workspace, and professional technical training",
+        heroBtnContact: "Contact Me",
+        heroBtnCV: "Download CV (PDF)",
+        heroBtnExp: "View My Work",
+        ctWhatsApp: "Direct WhatsApp",
+        aboutLabel: "About Me",
+        aboutTitle: "Who I Am",
+        aboutP1: "A promising technical and administrative professional combining hands-on field experience in computer hardware maintenance with formal vocational training from the Technical Institute.",
+        aboutP2: "Full proficiency in cloud and office productivity suites from Microsoft 365 and Google Workspace, with strong capabilities in diagnosing hardware and software issues, organizing records, and executing administrative and HR support tasks efficiently.",
+        stat1Title: "Hardware Maintenance",
+        stat1Sub: "PC diagnostics & repairs",
+        stat2Title: "Cloud Productivity",
+        stat2Sub: "Microsoft & Google Workspace",
+        stat3Title: "Digital Admin & HR",
+        stat3Sub: "Archiving & record keeping",
+        stat4Title: "High Reliability",
+        stat4Sub: "Committed under pressure",
+        expLabel: "Experience",
+        expTitle: "Projects & Work Experience",
+        exp1Role: "Computer Hardware & IT Support Technician",
+        exp1Meta: "Tabuk, Saudi Arabia | Freelance & Applied",
+        exp1_1: "<strong>Hardware Troubleshooting:</strong> Diagnosing electrical and mechanical hardware issues, repairing and upgrading internal components.",
+        exp1_2: "<strong>OS Installation & Tuning:</strong> Installing and configuring Windows operating systems, security software, and device drivers for optimal performance.",
+        exp1_3: "<strong>PC Assembly & Diagnostics:</strong> Component compatibility testing, hardware cleaning, and thorough cooling system inspection.",
+        exp1_4: "<strong>Rapid Technical Support:</strong> Providing direct technical support, troubleshooting software/hardware incidents, and delivering fast solutions.",
+        exp2Role: "Office & HR Administrative Support",
+        exp2Meta: "Office Application & Applied Training",
+        exp2_1: "<strong>Document & Cloud Management:</strong> Managing and organizing files using Google Workspace (Docs, Sheets, Drive, Forms).",
+        exp2_2: "<strong>Reports & Forms Preparation:</strong> Creating structured reports, tables, and presentations via Microsoft Office (Excel, Word, PowerPoint).",
+        exp2_3: "<strong>Digital Data Archiving:</strong> Accurate and rapid data entry and records auditing in compliance with HR standards.",
+        exp2_4: "<strong>Professional Certifications:</strong> Completed HR Operations training and practical application courses at the Technical Institute.",
+        skillsLabel: "Skills",
+        skillsTitle: "Technical & Operational Skills",
+        sk1Title: "Hardware & PC Maintenance",
+        sk1Desc: "Disassembling, component replacement, mechanical/electrical diagnostics, and system upgrades.",
+        sk2Title: "Microsoft Office Suite",
+        sk2Desc: "Advanced use of Word, Excel, and PowerPoint for generating precise reports and templates.",
+        sk3Title: "Google Workspace Cloud",
+        sk3Desc: "Cloud storage management, Google Docs, Sheets, and interactive Forms.",
+        sk4Title: "Windows Operating Systems",
+        sk4Desc: "Windows installation, configuration, troubleshooting, and driver setup.",
+        sk5Title: "Administrative & HR Operations",
+        sk5Desc: "Digital records archiving, workflow organization, and employee support tasks.",
+        sk6Title: "Professional & Soft Skills",
+        sk6Desc: "High accuracy, data confidentiality, problem-solving, teamwork, and composure under pressure.",
+        eduLabel: "Qualifications",
+        eduTitle: "Education & Languages",
+        eduCardTitle: "Education & Qualifications",
+        eduDegree: "High School Diploma",
+        eduLoc: "Tabuk, Saudi Arabia",
+        eduPoint1: "<strong>Technical Institute Vocational Training:</strong> Practical hands-on training in technical applications and PC hardware systems.",
+        eduPoint2: "<strong>HR Operations Course:</strong> Specialized training in office administration, data entry, and personnel workflows.",
+        langCardTitle: "Languages & Proficiency",
+        langAr: "Arabic",
+        langArBadge: "Native (100% Fluent)",
+        langArDesc: "Professional communication, report writing, and client interactions.",
+        langEn: "English",
+        langEnBadge: "Beginner",
+        langEnDesc: "Good knowledge of technical and computing terms, reading documentation, and software interfaces.",
+        ctaTitle: "Have a Project or Opportunity?",
+        ctaDesc: "Ready to collaborate and deliver high-efficiency results. Get in touch directly."
+      }
+    };
+    var currentLang = localStorage.getItem('site_lang') || 'ar';
+
+    function setLanguage(lang) {
+      currentLang = lang;
+      localStorage.setItem('site_lang', lang);
+
+      // HTML attributes
+      document.documentElement.lang = lang;
+      document.documentElement.dir = lang === 'ar' ? 'rtl' : 'ltr';
+
+      // Page Title
+      document.title = translations[lang].pageTitle;
+
+      // Update all elements with data-i18n
+      document.querySelectorAll('[data-i18n]').forEach(function(el) {
+        var key = el.getAttribute('data-i18n');
+        if (translations[lang] && translations[lang][key]) {
+          el.innerHTML = translations[lang][key];
+        }
+      });
+
+      // Update switcher buttons
+      var nextLangLabel = lang === 'ar' ? 'English' : 'العربية';
+      var langBtnText = document.getElementById('langBtnText');
+      if (langBtnText) langBtnText.textContent = nextLangLabel;
+      var moLangBtnText = document.getElementById('moLangBtnText');
+      if (moLangBtnText) moLangBtnText.textContent = nextLangLabel;
+    }
+
+    function toggleLanguage() {
+      var nextLang = currentLang === 'ar' ? 'en' : 'ar';
+      document.body.classList.add('lang-fading');
+      setTimeout(function() {
+        setLanguage(nextLang);
+        setTimeout(function() {
+          document.body.classList.remove('lang-fading');
+        }, 40);
+      }, 110);
+    }
+
+    // Initialize saved language
+    setLanguage(currentLang);
+  </script>
+</body>
+</html>

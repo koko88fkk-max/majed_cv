@@ -627,18 +627,16 @@
     }
 
     .num-v {
-      font-family: 'Plus Jakarta Sans', sans-serif;
-      font-size: 34px;
+      font-family: 'Plus Jakarta Sans', 'IBM Plex Sans Arabic', sans-serif;
+      font-size: clamp(21px, 2.8vw, 27px);
       font-weight: 800;
-      color: var(--t5);
-      letter-spacing: -0.03em;
-      line-height: 1;
+      color: var(--accent-dim);
+      letter-spacing: -0.02em;
+      line-height: 1.15;
       margin-bottom: 6px;
-      direction: ltr !important;
-      unicode-bidi: isolate !important;
       display: inline-flex;
-      align-items: baseline;
-      gap: 1px;
+      align-items: center;
+      gap: 4px;
     }
 
     .num-digit {
@@ -1670,81 +1668,93 @@
       </div>
       <div class="ab-g">
         <div class="rv rv-d1">
-          <p class="ab-p" data-i18n="aboutP1">متخصص في الدعم الفني وتطوير واجهات الويب وحلول التجارة الإلكترونية. أمتلك خبرة عملية لأكثر من 4 سنوات في التعامل مع أنظمة التشغيل وحل المشكلات التقنية وتوظيف أدوات الذكاء الاصطناعي لرفع كفاءة وسرعة العمل.</p>
-          <p class="ab-p" data-i18n="aboutP2">أسست وأدرت متجر ومنصة t3n الرقمية وحققت مبيعات تجاوزت 10,000 ريال سعودي بأكثر من 100 تقييم إيجابي موثق، مع إتقان كامل لأتمتة العمليات عبر بوتات Discord، وإدارة بوابات الدفع الإلكتروني، وحل مشكلات الأنظمة بكفاءة عالية.</p>
+          <p class="ab-p" data-i18n="aboutP1">كفاءة تقنية وإدارية واعدة تجمع بين الخلفية الميدانية في صيانة عتاد الحاسب الآلي (Hardware &amp; Maintenance) والتأهيل المهني والتطبيقي من المعهد التقني.</p>
+          <p class="ab-p" data-i18n="aboutP2">إتقان تام لحلول وحزم العمل السحابية والمكتبية من Microsoft 365 و Google Workspace، مع قدرة عالية على تشخيص الأعطال التقنية والميكانيكية بدقة، إدارة وتنظيم البيانات، وإنجاز المهام الإدارية ودعم الموارد البشرية بكفاءة ومسؤولية ضمن بيئات العمل المختلفة.</p>
         </div>
         <div class="ab-nums rv rv-d2">
-          <!-- Stat 1 -->
+          <!-- Stat 1: Hardware Maintenance -->
           <div class="num-c">
             <div class="num-top">
               <div class="num-ic">
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="7" width="20" height="14" rx="2"/><path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"/></svg>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <rect x="2" y="3" width="20" height="14" rx="2"/>
+                  <line x1="8" y1="21" x2="16" y2="21"/>
+                  <line x1="12" y1="17" x2="12" y2="21"/>
+                </svg>
               </div>
-              <span class="num-tag">خبرة عملية</span>
+              <span class="num-tag" data-i18n="stat1Tag">صيانة عتاد</span>
             </div>
             <div>
-              <div class="num-v" dir="ltr">
-                <span class="num-digit">4</span><span class="num-plus">+</span>
+              <div class="num-v">
+                <span data-i18n="stat1Value">Hardware</span>
               </div>
-              <div class="num-l" data-i18n="stat1Title">سنوات خبرة</div>
-              <div class="num-sub" data-i18n="stat1Sub">في تطوير الويب والدعم الفني</div>
+              <div class="num-l" data-i18n="stat1Title">صيانة عتاد الحاسب</div>
+              <div class="num-sub" data-i18n="stat1Sub">تشخيص الأعطال، فك وتركيب وتجميع الأجهزة</div>
             </div>
           </div>
 
-          <!-- Stat 2 -->
+          <!-- Stat 2: Cloud Productivity -->
           <div class="num-c">
             <div class="num-top">
               <div class="num-ic">
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M17.5 19H9a7 7 0 1 1 6.71-9h1.79a4.5 4.5 0 1 1 0 9Z"/>
+                </svg>
               </div>
-              <span class="num-tag">تقييم موثق</span>
+              <span class="num-tag" data-i18n="stat2Tag">إنتاجية مكتبية</span>
             </div>
             <div>
-              <div class="num-v" dir="ltr">
-                <span class="num-digit">100</span><span class="num-plus">+</span>
+              <div class="num-v">
+                <span data-i18n="stat2Value">Office 365</span>
               </div>
-              <div class="num-l" data-i18n="stat2Title">عميل موثق</div>
-              <div class="num-sub" data-i18n="stat2Sub">تقييمات إيجابية معتمدة</div>
+              <div class="num-l" data-i18n="stat2Title">تطبيقات وحزم العمل</div>
+              <div class="num-sub" data-i18n="stat2Sub">Microsoft Office &amp; Google Workspace</div>
             </div>
           </div>
 
-          <!-- Stat 3 -->
+          <!-- Stat 3: HR & Admin Operations -->
           <div class="num-c">
             <div class="num-top">
               <div class="num-ic">
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="23 6 13.5 15.5 8.5 10.5 1 18"/><polyline points="17 6 23 6 23 12"/></svg>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/>
+                  <polyline points="14 2 14 8 20 8"/>
+                  <line x1="16" y1="13" x2="8" y2="13"/>
+                  <line x1="16" y1="17" x2="8" y2="17"/>
+                </svg>
               </div>
-              <span class="num-tag">منصة t3n</span>
+              <span class="num-tag" data-i18n="stat3Tag">عمليات إدارية</span>
             </div>
             <div>
-              <div class="num-v" dir="ltr">
-                <span class="num-digit">10K</span><span class="num-plus">+</span>
+              <div class="num-v">
+                <span data-i18n="stat3Value">HR &amp; Admin</span>
               </div>
-              <div class="num-l" data-i18n="stat3Title">ريال مبيعات وإنجاز</div>
-              <div class="num-sub" data-i18n="stat3Sub">عبر متجر ومنصة t3n</div>
+              <div class="num-l" data-i18n="stat3Title">الدعم الإداري والأرشفة</div>
+              <div class="num-sub" data-i18n="stat3Sub">تنظيم الوثائق، إدخال وتدقيق السجلات بدقة</div>
             </div>
           </div>
 
-          <!-- Stat 4 -->
+          <!-- Stat 4: Technical Qualification & Soft Skills -->
           <div class="num-c">
             <div class="num-top">
               <div class="num-ic">
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
+                </svg>
               </div>
-              <span class="num-tag">جاهزية دائمة</span>
+              <span class="num-tag" data-i18n="stat4Tag">تأهيل مهني</span>
             </div>
             <div>
-              <div class="num-v" dir="ltr">
-                <span class="num-digit">24</span><span class="num-slash">/</span><span class="num-digit">7</span>
+              <div class="num-v">
+                <span data-i18n="stat4Value">معهد التقنية</span>
               </div>
-              <div class="num-l" data-i18n="stat4Title">استجابة ودعم مستمر</div>
-              <div class="num-sub" data-i18n="stat4Sub">جاهزية لحل المشكلات</div>
+              <div class="num-l" data-i18n="stat4Title">تأهيل تقني معتمد</div>
+              <div class="num-sub" data-i18n="stat4Sub">دقة وأمانة والتزام كامل بتحمل ضغوط العمل</div>
             </div>
           </div>
         </div>
       </div>
-    </div>
-  </section>
+    </div></section>
 
   <!-- EXPERIENCE -->
   <section class="sec" id="exp">
@@ -2185,16 +2195,24 @@
         ctWhatsApp: "واتساب مباشر",
         aboutLabel: "نبذة عني",
         aboutTitle: "من أنا",
-        aboutP1: "كفاءة تقنية وإدارية واعدة تجمع بين الخلفية الميدانية في صيانة عتاد الحاسب الآلي (Hardware & Maintenance) والتأهيل المهني من المعهد التقني.",
+        aboutP1: "كفاءة تقنية وإدارية واعدة تجمع بين الخلفية الميدانية في صيانة عتاد الحاسب الآلي (Hardware & Maintenance) والتأهيل المهني والتطبيقي من المعهد التقني.",
         aboutP2: "إتقان تام لحلول وحزم العمل السحابية والمكتبية من Microsoft 365 و Google Workspace، مع قدرة عالية على تشخيص الأعطال التقنية والميكانيكية بدقة، إدارة وتنظيم البيانات، وإنجاز المهام الإدارية ودعم الموارد البشرية بكفاءة ومسؤولية ضمن بيئات العمل المختلفة.",
-        stat1Title: "صيانة عتاد متكاملة",
-        stat1Sub: "تشخيص وإصلاح الأجهزة",
-        stat2Title: "حزم العمل السحابية",
-        stat2Sub: "Microsoft & Google Workspace",
-        stat3Title: "الدعم الإداري الرقمي",
-        stat3Sub: "أرشفة وتنظيم السجلات",
-        stat4Title: "جاهزية ودقة عالية",
-        stat4Sub: "التزام وتحمل ضغوط العمل",
+        stat1Tag: "صيانة عتاد",
+        stat1Value: "Hardware",
+        stat1Title: "صيانة عتاد الحاسب",
+        stat1Sub: "تشخيص الأعطال، فك وتركيب وتجميع الأجهزة",
+        stat2Tag: "إنتاجية مكتبية",
+        stat2Value: "Office 365",
+        stat2Title: "تطبيقات وحزم العمل",
+        stat2Sub: "Microsoft Office & Google Workspace",
+        stat3Tag: "عمليات إدارية",
+        stat3Value: "HR & Admin",
+        stat3Title: "الدعم الإداري والأرشفة",
+        stat3Sub: "تنظيم الوثائق، إدخال وتدقيق السجلات بدقة",
+        stat4Tag: "تأهيل مهني",
+        stat4Value: "معهد التقنية",
+        stat4Title: "تأهيل تقني معتمد",
+        stat4Sub: "دقة وأمانة والتزام كامل بتحمل ضغوط العمل",
         expLabel: "الخبرات",
         expTitle: "المشاريع والخبرات العملية",
         exp1Role: "فني صيانة حاسب ودعم فني (Computer Hardware & IT Support)",
@@ -2260,14 +2278,22 @@
         aboutTitle: "Who I Am",
         aboutP1: "A promising technical and administrative professional combining hands-on field experience in computer hardware maintenance with formal vocational training from the Technical Institute.",
         aboutP2: "Full proficiency in cloud and office productivity suites from Microsoft 365 and Google Workspace, with strong capabilities in diagnosing hardware and software issues, organizing records, and executing administrative and HR support tasks efficiently.",
+        stat1Tag: "Hardware Support",
+        stat1Value: "Hardware",
         stat1Title: "Hardware Maintenance",
-        stat1Sub: "PC diagnostics & repairs",
-        stat2Title: "Cloud Productivity",
-        stat2Sub: "Microsoft & Google Workspace",
-        stat3Title: "Digital Admin & HR",
-        stat3Sub: "Archiving & record keeping",
-        stat4Title: "High Reliability",
-        stat4Sub: "Committed under pressure",
+        stat1Sub: "Diagnostics, assembly & component repairs",
+        stat2Tag: "Office Productivity",
+        stat2Value: "Office 365",
+        stat2Title: "Cloud Productivity Suites",
+        stat2Sub: "Microsoft Office & Google Workspace",
+        stat3Tag: "Admin Operations",
+        stat3Value: "HR & Admin",
+        stat3Title: "Digital Archiving & Support",
+        stat3Sub: "Records management & precise data entry",
+        stat4Tag: "Certified Training",
+        stat4Value: "Tech Institute",
+        stat4Title: "Technical Readiness",
+        stat4Sub: "High accuracy & composure under pressure",
         expLabel: "Experience",
         expTitle: "Projects & Work Experience",
         exp1Role: "Computer Hardware & IT Support Technician",
